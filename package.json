@@ -1,0 +1,20 @@
+{
+  "name": "aravind-calling-agent",
+  "version": "1.0.0",
+  "description": "AI phone assistant: answers questions about Aravind, books appointments and services using Google Calendar (Vapi + Node.js)",
+  "main": "src/server.js",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:calendar": "node scripts/test-calendar.js",
+    "test:tools": "node scripts/test-tools.js",
+    "prompt": "node scripts/print-prompt.js",
+    "create-assistant": "node scripts/create-assistant.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "googleapis": "^191.0.0"
+  }
+}

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: aravind-calling-agent
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: GOOGLE_CALENDAR_ID
+        sync: false
+      - key: GOOGLE_CREDENTIALS_JSON
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true
